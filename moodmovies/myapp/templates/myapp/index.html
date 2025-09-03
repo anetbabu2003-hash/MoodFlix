@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   {% load static %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodFlix - Home</title>
+  <link rel="stylesheet"  href="{% static 'myapp/style.css' %}">
+  <style>
+    
+  </style>
+</head>
+<body>
+  {% if messages %}
+  <script>
+    {% for message in messages %}
+      alert("{{ message|escapejs }}");
+    {% endfor %}
+  </script>
+{% endif %}
+  <nav class="navbar">
+    <h2 style="font-size:30px;">MoodFlix</h2>
+    <ul>
+     
+    <li><a href="{% url 'index' %}">Home</a></li>
+    <li><a href="{% url 'login' %}">Login</a></li>
+    <li><a href="{% url 'signup' %}">Sign Up</a></li>
+ 
+
+
+    </ul>
+  </nav>
+
+  <section class="mood-container">
+    <h1>Welcome! What's your mood?</h1>
+    <div class="moods">
+      <button onclick="showMovies('Happy')">😊 Happy</button>
+      <button onclick="showMovies('Sad')">😥 Sad</button>
+      <button onclick="showMovies('Thrilled')">😲 Thrilled</button>
+      <button onclick="showMovies('Excited')">😎 Excited</button>
+      <button onclick="showMovies('Thoughtful')">🤔 Thoughtful</button>
+      <button onclick="showMovies('Funny')">😂 Funny</button>
+    </div>
+  </section>
+
+  <section class="movies" id="movieList"></section>
+
+  <script src="{% static 'myapp/script.js' %}"></script>
+</body>
+</html>

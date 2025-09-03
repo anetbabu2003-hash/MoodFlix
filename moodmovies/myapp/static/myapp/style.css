@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Form Styling */
+.form-container {
+  background: rgba(255,255,255,0.15);
+  padding: 30px;
+  border-radius: 12px;
+  margin: 100px auto;
+  width: 320px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.form-container input {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+.form-container input:focus {
+  outline: none;
+  border: 2px solid #2575fc;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: #2575fc;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #6a11cb;
+}
+
+.form-container p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.form-container a {
+  color: #fff;
+  text-decoration: underline;
+}
+.form-container input, .form-container button { display: block; width: 100%; margin: 10px 0; padding: 10px; } 
+.mood-container .moods button { margin: 10px; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; }
+ .movies { color:black; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; padding: 20px; } 
+ .card { background: #fff; border-radius: 10px; padding: 10px; text-align: center; box-shadow: 0px 2px 5px rgba(0,0,0,0.1); } 
+.card img { width: 100%; border-radius: 10px;}

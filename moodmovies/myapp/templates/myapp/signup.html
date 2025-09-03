@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   {% load static %}
+   {% if messages %}
+  <script>
+    {% for message in messages %}
+      alert("{{ message|escapejs }}");
+    {% endfor %}
+  </script>
+{% endif %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodFlix - Sign Up</title>
+  <link rel="stylesheet"  href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+   <nav class="navbar" style="display:flex; justify-content:center; align-items:center; font-size:30px; padding:15px; background:rgba(0,0,0,0.2);">
+  <h2>MoodFlix</h2>
+</nav>
+ 
+  <div class="form-container">
+    <h2>Sign Up</h2>
+     <form method="POST" action="{% url 'signup' %}">
+        {% csrf_token %}
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+
+   
+    <p>Already have an account? <a href="{% url 'login' %}">Login</a></p>
+    
+
+  </div>
+  <script src="{% static 'myapp/script.js' %}"></script>
+</body>
+</html>
